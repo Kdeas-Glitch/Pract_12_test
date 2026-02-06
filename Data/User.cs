@@ -14,36 +14,29 @@ namespace Pract_12.Data
             get => _id;
             set => SetProperty(ref _id, value);
         }
-        private string _login;
-        public string Login
+        private string _firstName;
+        public string FirstName
         {
-            get => _login;
-            set => SetProperty(ref _login, value);
+            get => _firstName;
+            set => SetProperty(ref _firstName, value);
         }
-        private string _name;
-        public string Name
+        private string _middleName;
+        public string MiddleName
         {
-            get => _name;
-            set => SetProperty(ref _name, value);
+            get => _middleName;
+            set => SetProperty(ref _middleName, value);
         }
-        private string _email;
-        public string Email
+        private string _lastName;
+        public string LastName
         {
-            get => _email;
-            set => SetProperty(ref _email, value);
+            get => _lastName;
+            set => SetProperty(ref _lastName, value);
         }
-
-        private string _password;
-        public string Password
+        private DateTime _birthday;
+        public DateTime Birthday
         {
-            get => _password;
-            set => SetProperty(ref _password, value);
-        }
-        private DateTime _createdAt;
-        public DateTime CreatedAt
-        {
-            get => _createdAt;
-            set => SetProperty(ref _createdAt, value);
+            get => _birthday;
+            set => SetProperty(ref _birthday, value);
         }
     }
 }

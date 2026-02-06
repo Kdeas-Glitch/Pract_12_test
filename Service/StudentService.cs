@@ -21,11 +21,10 @@ namespace Pract_12.Service
         {
             var _student = new Student
             {
-                Name = student.Name,
-                Login = student.Login,
-                Email = student.Email,
-                Password = student.Password,
-                CreatedAt = student.CreatedAt,
+                FirstName = student.FirstName,
+                LastName = student.LastName,
+                MiddleName = student.MiddleName,
+                Birthday = student.Birthday,
             };
             _db.Add<Student>(_student);
             Commit();
@@ -34,12 +33,12 @@ namespace Pract_12.Service
         public int Commit() => _db.SaveChanges();
         public void GetAll()
         {
-            //var students = _db.Students.ToList();
-            //Students.Clear();
-            //foreach (var student in students)
-            //{
-            //    Students.Add(student);
-            //}
+            var students = _db.Students.ToList();
+            Students.Clear();
+            foreach (var student in students)
+            {
+                Students.Add(student);
+            }
         }
         public void Remove(Student student)
         {
@@ -50,3 +49,4 @@ namespace Pract_12.Service
         }
     }
 }
+
